@@ -113,13 +113,17 @@ $$\mathcal{M}_n^{(k)} \equiv P_1^{(k)} \, U_n \, P_1^{(k)} = G_{ij}^{(k)} + F_{i
 
 ![E8 Branching Hub Comparison](e8_branching_hub_comparison_300dpi.jpg)
 
+![E8 Quasicrystal Micro-Structure Zoom](e8_quasicrystal_zoom_300dpi.jpg)
+
 **[English]** Exact eigenvalue decomposition of the 240-root $E_8$ system confirms that both regimes originate from the exact same Principal Ideal:
 1. **Rational Slice (Left / Top Panel — Affine $\tilde{E}_8$ Crystal Limit):** All 240 roots collapse onto just 25 degenerate lattice nodes (e.g., multiplicity $\times 50$ at the origin), trapping dynamics within periodic translational symmetry.
 2. **Golden-Ratio Coxeter Plane (Right / Bottom Panel — $H_4 \oplus H_4'$ Bypass):** All 240 roots project with **zero overlap**, separating cleanly into 8 concentric $C_{10}$ rings (24 regular decagons in total: 120 roots in outer $P_1$ and 120 roots in inner $P_2$ at exact ratio $R_{P_1} / R_{P_2} = \phi$). Cross-bridges between $P_1$ and $P_2$ provide the algebraic channels for dimensional elevation phase transitions ( $k \to k+1$ ) when non-commutative phase distortion exceeds threshold.
 
 **[日本語]** 240本の $E_8$ ルート系に対する厳密な固有値分解により、両者がまったく同じ単項イデアルの異なる射影断面であることが実証される：
 1. **有理スライス断面（アフィン $\tilde{E}_8$ 結晶極限）:** 240本のルートがわずか25個の格子点（中心の $\times 50$ 重縮退など）へ重なり合って潰れ、並進対称性を持つ周期結晶の枠内に閉じ込められる。
-2. **黄金比コクセター平面（ $H_4 \oplus H_4'$ バイパス射影）:** 240本すべてのルートが**重複ゼロ**で分離し、8層の同心 $C_{10}$ リング（計24個の正十角形：外輪 $P_1$ に120本、内輪 $P_2$ に120本、半径比 $R_{P_1} / R_{P_2} = \phi$ ）を形成する。さらに微細構造ズーム（ `e8_quasicrystal_zoom_300dpi.jpg` ）に現れる $P_1$ と $P_2$ を結ぶ架橋メッシュは、非可換な位相歪みが限界を超えた際に $P_2$ から軸を回収して次元上昇（相転移： $k \to k+1$ ）を起こす代数通路に対応する。   
+
+2. **黄金比コクセター平面（ $H_4 \oplus H_4'$ バイパス射影）:** 240本すべてのルートが**重複ゼロ**で分離し、8層の同心 $C_{10}$ リング（計24個の正十角形：外輪 $P_1$ に120本、内輪 $P_2$ に120本、半径比 $R_{P_1} / R_{P_2} = \phi$ ）を形成する。さらに下記の微細構造ズームに現れる $P_1$ と $P_2$ を結ぶ架橋メッシュは、非可換な位相歪みが限界を超えた際に $P_2$ から軸を回収して次元上昇（相転移： $k \to k+1$ ）を起こす代数通路に対応する。
+
 
 ---
 
