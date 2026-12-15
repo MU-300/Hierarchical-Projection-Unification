@@ -82,7 +82,7 @@ $$\mathcal{M}_n^{(k)} \equiv P_1^{(k)} \, U_n \, P_1^{(k)} = G_{ij}^{(k)} + F_{i
 
 2. **Elimination of Spacetime Singularities / 時空特異点の完全な解消:**  
    **[EN]** Singularities are artifacts of dividing by zero in continuous coordinate metrics ( $g_{\mu\nu}$ ). Because $P_1^{(k)}$ is a bounded orthogonal projection operator ( $\|P_1^{(k)}\| \le 1$ ) and $U_n$ is unitary ( $\|U_n\| = 1$ ), the norm of the unified field operator $\mathcal{M}_n^{(k)}$ is strictly bounded above by $1$ at every tier and vanishes smoothly at $k = 0$.  
-   **[日本語]** 特異点とは、連続座標計量（ $g_{\mu\nu}$ ）においてゼロ除算を行うことで生じる人為的な破綻である。 $P_1^{(k)}$ は有界な直交射影演算子（ $\|P_1^{(k)}\| \le 1$ ）であり、 $U_n$ はユニタリ演算子（ $\|U_n\| = 1$ ）であるため、統一場演算子 $\mathcal{M}_n^{(k)}$ のノルムはあらゆる階層で厳密に $1$ 以下に抑えられ、 $k = 0$ において滑らかにゼロへと収束する。
+   **[日本語]** 特異点とは、連続座標計量 （ $g_{\mu\nu}$  ） においてゼロ除算を行うことで生じる人為的な破綻である。 $P_1^{(k)}$ は有界な直交射影演算子（ $\|P_1^{(k)}\| \le 1$ ）であり、 $U_n$ はユニタリ演算子（ $\|U_n\| = 1$ ）であるため、統一場演算子 $\mathcal{M}_n^{(k)}$ のノルムはあらゆる階層で厳密に $1$ 以下に抑えられ、 $k = 0$ において滑らかにゼロへと収束する。
 
 ---
 
