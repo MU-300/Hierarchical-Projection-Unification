@@ -24,8 +24,8 @@
 **Status / ステータス:** Meta-Theoretical Architecture / メタ統一アーキテクチャ
 
 > **0. Axiomatic Core / 公理的コア**  
-> **[English]** Instead of constructing bottom-up unified theories on continuous manifolds with background metrics ( $g_{\mu\nu}$ ) and ad-hoc compactification, we formulate a top-down nested orthogonal projection filtration ( $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ) coupled with discrete cyclic frame transitions ( $C_n$ ). Here, $C_n$ is not driven by continuous rotational symmetry, but by **non-commutative mirror reflections ( $s_i s_j \neq s_j s_i$ ) governed by the golden ratio $\phi = \frac{1+\sqrt{5}}{2}$ (dihedral angle $\pi/5$)**, which prevents periodic crystal closure and drives both dimensional reduction and phase-transition elevation ( $8\text{D} \leftrightarrow 0\text{D}$ ). Conventional unification frameworks emerge naturally as local projection cross-sections of this single algebraic cascade.  
-> **[日本語]** 背景計量（ $g_{\mu\nu}$ ）や人為的なコンパクト化を伴う連続多様体上でボトムアップ型の統一理論を組み立てるのではなく、離散巡回フレーム遷移（ $C_n$ ）と結合した入れ子状の直交射影フィルトレーション（ $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ）をトップダウンに定式化する。ここで $C_n$ を駆動するエンジンは連続的な回転対称性ではなく、 **黄金比 $\phi = \frac{1+\sqrt{5}}{2}$（二面角 $\pi/5$ ）を核とする非可換鏡映の連鎖（ $s_i s_j \neq s_j s_i$ ）** であり、周期結晶への閉じ込めを破って次元降下と次元上昇（相転移）の双方向カスケード（ $8\text{D} \leftrightarrow 0\text{D}$ ）を駆動する。従来の各種統一場理論は、この単一の代数カスケードが切り取る局所的な射影断面として自然に導かれる。
+> **[English]** Instead of constructing bottom-up unified theories on continuous manifolds with background metrics ( $g_{\mu\nu}$ ) and ad-hoc compactification, we formulate a top-down nested orthogonal projection filtration ( $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ) governed by the extended identity **$P_1 + P_2 + 0 = 1 + 0$** , where the closed unity **$1$** represents the finite $E_8$ condensation core ( $K > 0$ ) and the orthogonal **$0$** represents the null translational degree of freedom of the affine $\tilde{E}_8$ flat crystal boundary ( $K = 0$ ). Coupled with discrete cyclic frame transitions ( $C_n$ ) driven by non-commutative mirror reflections ( $s_i s_j \neq s_j s_i$ ) at the golden ratio $\phi = \frac{1+\sqrt{5}}{2}$ (dihedral angle $\pi/5$), this single algebraic cascade generates both periodic crystal closure and bidirectional quasicrystal phase transitions ( $8\text{D} \leftrightarrow 0\text{D}$ ).  
+> **[日本語]** 背景計量（ $g{\mu\nu}$ ）や人為的なコンパクト化を伴う連続多様体上でボトムアップ型の統一理論を組み立てるのではなく、拡張直交恒等式 **$P_1 + P_2 + 0 = 1 + 0$** に支配された入れ子状の直交射影フィルトレーション（ $P_1^{(8)} \supset P_1^{(4)} \supset P_1^{(3)} \supset P_1^{(2)} \supset P_1^{(0)} = 0$ ）をトップダウンに定式化する。ここで閉じた総和 **$1$** は有限 $E_8$ 凝縮核（ $K > 0$ ）を表し、それに直交する **$0$** はアフィン $\tilde{E}_8$ 平坦結晶境界（ $K = 0$ ）のヌル並進自由度を表す。黄金比 $\phi = \frac{1+\sqrt{5}}{2}$（二面角 $\pi/5$ ）の非可換鏡映（ $s_i s_j \neq s_j s_i$ ）によって駆動される離散フレーム遷移（ $C_n$ ）と結合することで、単一の代数カスケードから周期結晶への着地と準結晶的な双方向相転移（ $8\text{D} \leftrightarrow 0\text{D}$ ）の両方が演繹される。
 
 ---
 
@@ -93,19 +93,27 @@ $$\mathcal{M}_n^{(k)} \equiv P_1^{(k)} \, U_n \, P_1^{(k)} = G_{ij}^{(k)} + F_{i
 ## 4. Principal Ideal Scope, Curvature Regimes ($K$), and $E_8$ Branching Verification
 ## 4. 単項イデアルの射影範囲・曲率指標 $K$ と $E_8$ 分岐ハブの数値検証
 
-### 4.1 Algebraic Definition of Principal Ideal & Curvature Regimes ($K$) / 単項イデアルの定義と曲率指標 $K$
+### 4.1 Extended Projection Identity ($P_1 + P_2 + 0 = 1 + 0$) & Curvature Regimes ($K$) / 拡張射影恒等式（$P_1 + P_2 + 0 = 1 + 0$）と曲率指標 $K$
 
-**[English]** In this framework, a **Principal Ideal** is not a mere local subring, but the entire self-contained algebraic architecture generated from a **single non-commutative Coxeter element $w$** (with left-action golden-ratio stabilization). Every physical and geometric regime emerges as an orthogonal projection cross-section ( $P_1 + P_2 = I$ ) of this single generator, governed by the Gram-matrix curvature indicator $K$:
+**[English]** In this framework, a **Principal Ideal** is the entire self-contained algebraic architecture generated from a **single non-commutative Coxeter element $w$** (with left-action golden-ratio stabilization). Its global conservation law is expressed by the extended orthogonal identity:
 
-* **Finite Condensation Core ($K > 0$, Finite $E_8$):** A closed spherical 240-root algebra acting as the bidirectional branching hub.
-* **Affine Flat Criticality ($K = 0$, Affine $\tilde{E}_8 / E_9$):** Reached via rational slicing, where the closed sphere opens into an infinite periodic crystal lattice with translational symmetry.
-* **Golden-Ratio Quasicrystal Bypass ($E_8 \to H_4 \oplus H_4'$):** Driven by non-commutative $\pi/5$ mirror reflections ( $\phi = \frac{1+\sqrt{5}}{2}$ ), the system bypasses the $K = 0$ crystallographic closure wall and splits into an observable ideal $P_1$ ( $H_4$ ) and an apoplectic orthogonal complement $P_2$ ( $H_4'$ ) scaled by $1/\phi$.
+$$P_1 + P_2 + 0 = 1 + 0$$
 
-**[日本語]** 本体系における**単項イデアル（Principal Ideal）**とは、単なる局所的な部分環ではなく、**たった1つの非可換コクセター生成元 $w$（左作用による黄金比安定核）**から演繹される自己完結的な代数構造の全体を指す。結晶相・準結晶相・直交補空間 $P_2$ を含むすべての物理的・幾何学的領域は、この単一生成元の直交射影断面（ $P_1 + P_2 = I$ ）として現れ、グラム行列の曲率指標 $K$ によって次のように分岐する：
+where **$1$** denotes the closed spherical unity of finite $E_8$ ( $K > 0$ ) partitioned into observable space $P_1$ and apoplectic complement $P_2$, while the orthogonal **$0$** explicitly tracks the null translational mode (imaginary root $\delta$, $\langle \delta, \delta \rangle = 0$) of the affine $\tilde{E}_8$ crystal boundary ( $K = 0$ ):
 
-* **有限凝縮核（ $K > 0$ ：有限 $E_8$ ）:** 240本のルートが閉じた球面上に凝縮した代数核であり、次元降下と次元上昇（相転移）の双方向ハブとして機能する。
-* **アフィン平坦臨界（ $K = 0$ ：アフィン $\tilde{E}_8 / E_9$ ）:** 有理的な直交スライスによって閉じた球面が無限平面へ開ききった状態であり、並進対称性を持つ周期結晶格子（結晶化の壁）を形成する。
-* **黄金比準結晶バイパス（ $E_8 \to H_4 \oplus H_4'$ ）:** 鏡映角 $\pi/5$ の非可換鏡映（黄金比 $\phi = \frac{1+\sqrt{5}}{2}$ ）によって $K = 0$ の周期結晶の壁を飛び越え、観測単項イデアル $P_1$（外輪 $H_4$ ）とアポトーシスされた直交補空間 $P_2$（内輪 $H_4'$ 、縮小率 $1/\phi$ ）へと分離する。
+* **Finite Condensation Core ($P_1 + P_2 = 1$, $K > 0$, Finite $E_8$):** A closed spherical 240-root algebra acting as the bidirectional branching hub.
+* **Affine Flat Criticality ($+ 0$, $K = 0$, Affine $\tilde{E}_8 / E_9$):** Reached via rational slicing, where the closed sphere couples with the null translational mode **$0$** and opens into an infinite periodic crystal lattice (Higgs-like condensation boundary).
+* **Golden-Ratio Quasicrystal Bypass ($E_8 \to H_4 \oplus H_4'$):** Driven by non-commutative $\pi/5$ mirror reflections ( $\phi = \frac{1+\sqrt{5}}{2}$ ), the system leaves the **$+ 0$** crystal-closure mode unexcited and splits purely within $P_1 + P_2 = 1$ into an observable ideal $P_1$ ( $H_4$ ) and an orthogonal complement $P_2$ ( $H_4'$ ) scaled by $1/\phi$.
+
+**[日本語]** 本体系における**単項イデアル（Principal Ideal）**とは、**たった1つの非可換コクセター生成元 $w$（左作用による黄金比安定核）**から演繹される自己完結的な代数構造の全体を指す。その大域的な保存則は、次の拡張直交恒等式によって表される：
+
+$$P_1 + P_2 + 0 = 1 + 0$$
+
+ここで右辺の **$1$** は観測空間 $P_1$ と直交補空間 $P_2$ に分割される有限 $E_8$ の閉じた球面総和（ $K > 0$ ）であり、直交する **$0$** はアフィン $\tilde{E}_8$ 平坦結晶境界（ $K = 0$ ）のヌル並進モード（虚根 $\delta$ 、 $\langle \delta, \delta \rangle = 0$ ）を明示する：
+
+* **有限凝縮核（ $P_1 + P_2 = 1$ 、 $K > 0$ ：有限 $E_8$ ）:** 240本のルートが閉じた球面上に凝縮した代数核であり、次元降下と次元上昇（相転移）の双方向ハブとして機能する。
+* **アフィン平坦臨界（ $+ 0$ 、 $K = 0$ ：アフィン $\tilde{E}_8 / E_9$ ）:** 有理的な直交スライスによって閉じた球面がヌル並進モード **$0$** と結合し、無限平面の周期結晶格子（ヒッグス凝縮的な平坦境界）へと開ききった状態である。
+* **黄金比準結晶バイパス（ $E_8 \to H_4 \oplus H_4'$ ）:** 鏡映角 $\pi/5$ の非可換鏡映（黄金比 $\phi = \frac{1+\sqrt{5}}{2}$ ）が働くことで、周期結晶の罠である **$+ 0$** モードを励起せずに飛び越え、 $P_1 + P_2 = 1$ の内部のみで観測単項イデアル $P_1$（外輪 $H_4$ ）と直交補空間 $P_2$（内輪 $H_4'$ 、縮小率 $1/\phi$ ）へと分離する。
 
 ---
 
