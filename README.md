@@ -93,7 +93,7 @@ $$\mathcal{M}_n^{(k)} \equiv P_1^{(k)} \, U_n \, P_1^{(k)} = G_{ij}^{(k)} + F_{i
 ## 4. Principal Ideal Scope, Curvature Regimes ($K$), and $E_8$ Branching Verification
 ## 4. 単項イデアルの射影範囲・曲率指標 $K$ と $E_8$ 分岐ハブの数値検証
 
-### 4.1 Extended Projection Identity ($P_1 + P_2 + 0 = 1 + 0$) & Curvature Regimes ($K$) / 拡張射影恒等式（$P_1 + P_2 + 0 = 1 + 0$）と曲率指標 $K$
+### 4.1 Extended Projection Identity ( $P_1 + P_2 + 0 = 1 + 0$ ) & Curvature Regimes ($K$) / 拡張射影恒等式（ $P_1 + P_2 + 0 = 1 + 0$ ）と曲率指標 $K$
 
 **[English]** In this framework, a **Principal Ideal** is the entire self-contained algebraic architecture generated from a **single non-commutative Coxeter element $w$** (with left-action golden-ratio stabilization). Its global conservation law is expressed by the extended orthogonal identity:
 
@@ -101,11 +101,11 @@ $$P_1 + P_2 + 0 = 1 + 0$$
 
 where **$1$** denotes the closed spherical unity of finite $E_8$ ( $K > 0$ ) partitioned into observable space $P_1$ and apoplectic complement $P_2$, while the orthogonal **$0$** explicitly tracks the null translational mode (imaginary root $\delta$, $\langle \delta, \delta \rangle = 0$) of the affine $\tilde{E}_8$ crystal boundary ( $K = 0$ ):
 
-* **Finite Condensation Core ($P_1 + P_2 = 1$, $K > 0$, Finite $E_8$):** A closed spherical 240-root algebra acting as the bidirectional branching hub.
-* **Affine Flat Criticality ($+ 0$, $K = 0$, Affine $\tilde{E}_8 / E_9$):** Reached via rational slicing, where the closed sphere couples with the null translational mode **$0$** and opens into an infinite periodic crystal lattice (Higgs-like condensation boundary).
-* **Golden-Ratio Quasicrystal Bypass ($E_8 \to H_4 \oplus H_4'$):** Driven by non-commutative $\pi/5$ mirror reflections ( $\phi = \frac{1+\sqrt{5}}{2}$ ), the system leaves the **$+ 0$** crystal-closure mode unexcited and splits purely within $P_1 + P_2 = 1$ into an observable ideal $P_1$ ( $H_4$ ) and an orthogonal complement $P_2$ ( $H_4'$ ) scaled by $1/\phi$.
+* **Finite Condensation Core ( $P_1 + P_2 = 1$, $K > 0$, Finite $E_8$ ):** A closed spherical 240-root algebra acting as the bidirectional branching hub.
+* **Affine Flat Criticality ( $+ 0$, $K = 0$, Affine $\tilde{E}_8 / E_9$ ):** Reached via rational slicing, where the closed sphere couples with the null translational mode **$0$** and opens into an infinite periodic crystal lattice (Higgs-like condensation boundary).
+* **Golden-Ratio Quasicrystal Bypass ( $E_8 \to H_4 \oplus H_4'$ ):** Driven by non-commutative $\pi/5$ mirror reflections ( $\phi = \frac{1+\sqrt{5}}{2}$ ), the system leaves the **$+ 0$** crystal-closure mode unexcited and splits purely within $P_1 + P_2 = 1$ into an observable ideal $P_1$ ( $H_4$ ) and an orthogonal complement $P_2$ ( $H_4'$ ) scaled by $1/\phi$.
 
-**[日本語]** 本体系における**単項イデアル（Principal Ideal）**とは、**たった1つの非可換コクセター生成元 $w$（左作用による黄金比安定核）**から演繹される自己完結的な代数構造の全体を指す。その大域的な保存則は、次の拡張直交恒等式によって表される：
+**[日本語]** 本体系における **単項イデアル（Principal Ideal）** とは、 **たった1つの非可換コクセター生成元 $w$（左作用による黄金比安定核）** から演繹される自己完結的な代数構造の全体を指す。その大域的な保存則は、次の拡張直交恒等式によって表される：
 
 $$P_1 + P_2 + 0 = 1 + 0$$
 
