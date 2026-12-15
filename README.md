@@ -90,6 +90,39 @@ $$\mathcal{M}_n^{(k)} \equiv P_1^{(k)} \, U_n \, P_1^{(k)} = G_{ij}^{(k)} + F_{i
 
 ---
 
+## 4. Principal Ideal Scope, Curvature Regimes ($K$), and $E_8$ Branching Verification
+## 4. 単項イデアルの射影範囲・曲率指標 $K$ と $E_8$ 分岐ハブの数値検証
+
+### 4.1 Algebraic Definition of Principal Ideal & Curvature Regimes ($K$) / 単項イデアルの定義と曲率指標 $K$
+
+**[English]** In this framework, a **Principal Ideal** is not a mere local subring, but the entire self-contained algebraic architecture generated from a **single non-commutative Coxeter element $w$** (with left-action golden-ratio stabilization). Every physical and geometric regime emerges as an orthogonal projection cross-section ( $P_1 + P_2 = I$ ) of this single generator, governed by the Gram-matrix curvature indicator $K$:
+
+* **Finite Condensation Core ($K > 0$, Finite $E_8$):** A closed spherical 240-root algebra acting as the bidirectional branching hub.
+* **Affine Flat Criticality ($K = 0$, Affine $\tilde{E}_8 / E_9$):** Reached via rational slicing, where the closed sphere opens into an infinite periodic crystal lattice with translational symmetry.
+* **Golden-Ratio Quasicrystal Bypass ($E_8 \to H_4 \oplus H_4'$):** Driven by non-commutative $\pi/5$ mirror reflections ( $\phi = \frac{1+\sqrt{5}}{2}$ ), the system bypasses the $K = 0$ crystallographic closure wall and splits into an observable ideal $P_1$ ( $H_4$ ) and an apoplectic orthogonal complement $P_2$ ( $H_4'$ ) scaled by $1/\phi$.
+
+**[日本語]** 本体系における**単項イデアル（Principal Ideal）**とは、単なる局所的な部分環ではなく、**たった1つの非可換コクセター生成元 $w$（左作用による黄金比安定核）**から演繹される自己完結的な代数構造の全体を指す。結晶相・準結晶相・直交補空間 $P_2$ を含むすべての物理的・幾何学的領域は、この単一生成元の直交射影断面（ $P_1 + P_2 = I$ ）として現れ、グラム行列の曲率指標 $K$ によって次のように分岐する：
+
+* **有限凝縮核（ $K > 0$ ：有限 $E_8$ ）:** 240本のルートが閉じた球面上に凝縮した代数核であり、次元降下と次元上昇（相転移）の双方向ハブとして機能する。
+* **アフィン平坦臨界（ $K = 0$ ：アフィン $\tilde{E}_8 / E_9$ ）:** 有理的な直交スライスによって閉じた球面が無限平面へ開ききった状態であり、並進対称性を持つ周期結晶格子（結晶化の壁）を形成する。
+* **黄金比準結晶バイパス（ $E_8 \to H_4 \oplus H_4'$ ）:** 鏡映角 $\pi/5$ の非可換鏡映（黄金比 $\phi = \frac{1+\sqrt{5}}{2}$ ）によって $K = 0$ の周期結晶の壁を飛び越え、観測単項イデアル $P_1$（外輪 $H_4$ ）とアポトーシスされた直交補空間 $P_2$（内輪 $H_4'$ 、縮小率 $1/\phi$ ）へと分離する。
+
+---
+
+### 4.2 Numerical Verification: Rational Crystal Collapse vs. Golden-Ratio Quasicrystal / 数値検証：有理結晶縮退と黄金比準結晶の対比
+
+![E8 Branching Hub Comparison](e8_branching_hub_comparison_300dpi.jpg)
+
+**[English]** Exact eigenvalue decomposition of the 240-root $E_8$ system confirms that both regimes originate from the exact same Principal Ideal:
+1. **Rational Slice (Left / Top Panel — Affine $\tilde{E}_8$ Crystal Limit):** All 240 roots collapse onto just 25 degenerate lattice nodes (e.g., multiplicity $\times 50$ at the origin), trapping dynamics within periodic translational symmetry.
+2. **Golden-Ratio Coxeter Plane (Right / Bottom Panel — $H_4 \oplus H_4'$ Bypass):** All 240 roots project with **zero overlap**, separating cleanly into 8 concentric $C_{10}$ rings (24 regular decagons in total: 120 roots in outer $P_1$ and 120 roots in inner $P_2$ at exact ratio $R_{P_1} / R_{P_2} = \phi$). Cross-bridges between $P_1$ and $P_2$ provide the algebraic channels for dimensional elevation phase transitions ( $k \to k+1$ ) when non-commutative phase distortion exceeds threshold.
+
+**[日本語]** 240本の $E_8$ ルート系に対する厳密な固有値分解により、両者がまったく同じ単項イデアルの異なる射影断面であることが実証される：
+1. **有理スライス断面（アフィン $\tilde{E}_8$ 結晶極限）:** 240本のルートがわずか25個の格子点（中心の $\times 50$ 重縮退など）へ重なり合って潰れ、並進対称性を持つ周期結晶の枠内に閉じ込められる。
+2. **黄金比コクセター平面（ $H_4 \oplus H_4'$ バイパス射影）:** 240本すべてのルートが**重複ゼロ**で分離し、8層の同心 $C_{10}$ リング（計24個の正十角形：外輪 $P_1$ に120本、内輪 $P_2$ に120本、半径比 $R_{P_1} / R_{P_2} = \phi$ ）を形成する。さらに微細構造ズーム（ `e8_quasicrystal_zoom_300dpi.jpg` ）に現れる $P_1$ と $P_2$ を結ぶ架橋メッシュは、非可換な位相歪みが限界を超えた際に $P_2$ から軸を回収して次元上昇（相転移： $k \to k+1$ ）を起こす代数通路に対応する。   
+
+---
+
 ## License / ライセンス
 
 This work is dedicated to the public domain under **CC0 1.0 Universal**. You can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission.  
